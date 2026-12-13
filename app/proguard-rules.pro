@@ -1,0 +1,2 @@
+-keep class com.google.mlkit.** { *; }
+-keep class jp.co.cyberagent.android.gpuimage.** { *; }
